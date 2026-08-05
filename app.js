@@ -16,6 +16,7 @@
     "Centros Esportivos e Estádios": "#0067b1",
     "Atividades ao Ar Livre / Remo e Canoagem": "#0090c9",
     "Atividades ao Ar Livre / Corrida e Caminhada": "#ff6f61",
+    "Cinemas de Rua": "#3f51b5",
   };
 
   // Category icon set — Google Material Symbols (fonts.google.com/icons) glyph names,
@@ -34,6 +35,7 @@
     "Centros Esportivos e Estádios": "stadium",
     "Atividades ao Ar Livre / Remo e Canoagem": "rowing",
     "Atividades ao Ar Livre / Corrida e Caminhada": "directions_run",
+    "Cinemas de Rua": "local_movies",
   };
 
   const DEFAULT_COLOR = "#414042";

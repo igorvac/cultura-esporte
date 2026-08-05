@@ -3,7 +3,7 @@
     "nome": "Museu de Arte de São Paulo (MASP)",
     "categoria": "Museus",
     "lat": -23.5615,
-    "lng": -46.6560,
+    "lng": -46.656,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5615,-46.6560"
   },
   {
@@ -23,7 +23,7 @@
   {
     "nome": "Museu Brasileiro da Escultura e Ecologia (MuBE)",
     "categoria": "Museus",
-    "lat": -23.5730,
+    "lat": -23.573,
     "lng": -46.6775,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5730,-46.6775"
   },
@@ -51,7 +51,7 @@
   {
     "nome": "Pinacoteca do Estado de São Paulo",
     "categoria": "Museus",
-    "lat": -23.5280,
+    "lat": -23.528,
     "lng": -46.6339,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5280,-46.6339"
   },
@@ -121,7 +121,7 @@
   {
     "nome": "Museu da Diversidade Sexual",
     "categoria": "Museus",
-    "lat": -23.5430,
+    "lat": -23.543,
     "lng": -46.6433,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5430,-46.6433"
   },
@@ -262,7 +262,7 @@
     "nome": "Farol Santander",
     "categoria": "Centros Culturais e Institutos",
     "lat": -23.5456,
-    "lng": -46.6340,
+    "lng": -46.634,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5456,-46.6340"
   },
   {
@@ -275,7 +275,7 @@
   {
     "nome": "Pavilhão da Bienal",
     "categoria": "Centros Culturais e Institutos",
-    "lat": -23.5880,
+    "lat": -23.588,
     "lng": -46.6558,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5880,-46.6558"
   },
@@ -317,7 +317,7 @@
   {
     "nome": "Sesc Consolação",
     "categoria": "Unidades SESC",
-    "lat": -23.5480,
+    "lat": -23.548,
     "lng": -46.6493,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5480,-46.6493"
   },
@@ -408,8 +408,8 @@
   {
     "nome": "Teatro Porto Seguro",
     "categoria": "Teatros",
-    "lat": -23.5350,
-    "lng": -46.6450,
+    "lat": -23.535,
+    "lng": -46.645,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5350,-46.6450"
   },
   {
@@ -465,7 +465,7 @@
     "nome": "Teatro Vivo",
     "categoria": "Teatros",
     "lat": -23.6214,
-    "lng": -46.6980,
+    "lng": -46.698,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.6214,-46.6980"
   },
   {
@@ -499,7 +499,7 @@
   {
     "nome": "Teatro Bibi Ferreira",
     "categoria": "Teatros",
-    "lat": -23.5570,
+    "lat": -23.557,
     "lng": -46.6416,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5570,-46.6416"
   },
@@ -534,7 +534,7 @@
   {
     "nome": "Tokio Marine Hall",
     "categoria": "Casas de Shows e Concertos",
-    "lat": -23.6330,
+    "lat": -23.633,
     "lng": -46.7212,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.6330,-46.7212"
   },
@@ -548,7 +548,7 @@
   {
     "nome": "Espaço Unimed",
     "categoria": "Casas de Shows e Concertos",
-    "lat": -23.5280,
+    "lat": -23.528,
     "lng": -46.6669,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5280,-46.6669"
   },
@@ -577,7 +577,7 @@
     "nome": "Blue Note SP",
     "categoria": "Casas de Shows e Concertos",
     "lat": -23.5615,
-    "lng": -46.6560,
+    "lng": -46.656,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5615,-46.6560"
   },
   {
@@ -611,7 +611,7 @@
   {
     "nome": "Bar Brahma",
     "categoria": "Casas de Shows e Concertos",
-    "lat": -23.5430,
+    "lat": -23.543,
     "lng": -46.6408,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5430,-46.6408"
   },
@@ -639,14 +639,14 @@
   {
     "nome": "Tendal da Lapa",
     "categoria": "Espaços Relacionados a Circo e Variedades",
-    "lat": -23.5230,
+    "lat": -23.523,
     "lng": -46.6975,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5230,-46.6975"
   },
   {
     "nome": "Galpão do Circo",
     "categoria": "Espaços Relacionados a Circo e Variedades",
-    "lat": -23.5530,
+    "lat": -23.553,
     "lng": -46.6925,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5530,-46.6925"
   },
@@ -661,7 +661,7 @@
     "nome": "Parque Ibirapuera",
     "categoria": "Parques",
     "lat": -23.5875,
-    "lng": -46.6580,
+    "lng": -46.658,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5875,-46.6580"
   },
   {
@@ -817,6 +817,229 @@
     "lat": -23.5614,
     "lng": -46.6558,
     "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5614,-46.6558"
+  },
+  {
+    "nome": "Sítio Morrinhos",
+    "categoria": "Museus",
+    "lat": -23.5065,
+    "lng": -46.6496,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5065,-46.6496"
+  },
+  {
+    "nome": "Museu Florestal Octávio Vecchi",
+    "categoria": "Museus",
+    "lat": -23.4571,
+    "lng": -46.6364,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.4571,-46.6364"
+  },
+  {
+    "nome": "Espaço Memória do Carandiru",
+    "categoria": "Museus",
+    "lat": -23.5081,
+    "lng": -46.6234,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5081,-46.6234"
+  },
+  {
+    "nome": "Museu do Dentista (IMOSP)",
+    "categoria": "Museus",
+    "lat": -23.5154,
+    "lng": -46.6267,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5154,-46.6267"
+  },
+  {
+    "nome": "Memorial da Resistência de São Paulo",
+    "categoria": "Museus",
+    "lat": -23.5348,
+    "lng": -46.6391,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5348,-46.6391"
+  },
+  {
+    "nome": "Museu Aberto de Arte Urbana (MAAU)",
+    "categoria": "Museus",
+    "lat": -23.5081,
+    "lng": -46.6252,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5081,-46.6252"
+  },
+  {
+    "nome": "MIS Experience",
+    "categoria": "Museus",
+    "lat": -23.514,
+    "lng": -46.6947,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.514,-46.6947"
+  },
+  {
+    "nome": "Centro Cultural da Juventude Ruth Cardoso",
+    "categoria": "Centros Culturais e Institutos",
+    "lat": -23.4759,
+    "lng": -46.6704,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.4759,-46.6704"
+  },
+  {
+    "nome": "Centro Cultural da Penha",
+    "categoria": "Centros Culturais e Institutos",
+    "lat": -23.5258,
+    "lng": -46.5485,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5258,-46.5485"
+  },
+  {
+    "nome": "Casa Guilherme de Almeida",
+    "categoria": "Centros Culturais e Institutos",
+    "lat": -23.5469,
+    "lng": -46.6739,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5469,-46.6739"
+  },
+  {
+    "nome": "Casa Mário de Andrade",
+    "categoria": "Centros Culturais e Institutos",
+    "lat": -23.5306,
+    "lng": -46.6603,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5306,-46.6603"
+  },
+  {
+    "nome": "Centro Cultural Cidade Tiradentes",
+    "categoria": "Centros Culturais e Institutos",
+    "lat": -23.5802,
+    "lng": -46.3899,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5802,-46.3899"
+  },
+  {
+    "nome": "Centro Cultural Vila Formosa",
+    "categoria": "Centros Culturais e Institutos",
+    "lat": -23.5717,
+    "lng": -46.5404,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5717,-46.5404"
+  },
+  {
+    "nome": "Centro Cultural Santo Amaro",
+    "categoria": "Centros Culturais e Institutos",
+    "lat": -23.6452,
+    "lng": -46.7087,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.6452,-46.7087"
+  },
+  {
+    "nome": "Centro Cultural do Grajaú",
+    "categoria": "Centros Culturais e Institutos",
+    "lat": -23.7354,
+    "lng": -46.6921,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.7354,-46.6921"
+  },
+  {
+    "nome": "Teatro Arthur Azevedo",
+    "categoria": "Teatros",
+    "lat": -23.5631,
+    "lng": -46.5969,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5631,-46.5969"
+  },
+  {
+    "nome": "Teatro Garagem",
+    "categoria": "Teatros",
+    "lat": -23.5308,
+    "lng": -46.6946,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5308,-46.6946"
+  },
+  {
+    "nome": "Teatro West Plaza",
+    "categoria": "Teatros",
+    "lat": -23.5224,
+    "lng": -46.6686,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5224,-46.6686"
+  },
+  {
+    "nome": "Teatro TBC (Teatro Brasileiro de Comédia)",
+    "categoria": "Teatros",
+    "lat": -23.5539,
+    "lng": -46.6431,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5539,-46.6431"
+  },
+  {
+    "nome": "Arena B3",
+    "categoria": "Casas de Shows e Concertos",
+    "lat": -23.5457,
+    "lng": -46.6343,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5457,-46.6343"
+  },
+  {
+    "nome": "Sesc Santana",
+    "categoria": "Unidades SESC",
+    "lat": -23.4966,
+    "lng": -46.6128,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.4966,-46.6128"
+  },
+  {
+    "nome": "Sesc Itaquera",
+    "categoria": "Unidades SESC",
+    "lat": -23.581,
+    "lng": -46.4686,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.581,-46.4686"
+  },
+  {
+    "nome": "Vila Maria Zélia",
+    "categoria": "Outros Espaços e Instalações",
+    "lat": -23.5343,
+    "lng": -46.6016,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5343,-46.6016"
+  },
+  {
+    "nome": "Cine Penha (Moviecom)",
+    "categoria": "Cinemas de Rua",
+    "lat": -23.5246,
+    "lng": -46.5463,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5246,-46.5463"
+  },
+  {
+    "nome": "Cine Penha Palace",
+    "categoria": "Cinemas de Rua",
+    "lat": -23.5242,
+    "lng": -46.5484,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5242,-46.5484"
+  },
+  {
+    "nome": "Cine Sala",
+    "categoria": "Cinemas de Rua",
+    "lat": -23.5635,
+    "lng": -46.6863,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5635,-46.6863"
+  },
+  {
+    "nome": "Cinema Olympia",
+    "categoria": "Cinemas de Rua",
+    "lat": -23.5495,
+    "lng": -46.6303,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5495,-46.6303"
+  },
+  {
+    "nome": "Cine Marabá",
+    "categoria": "Cinemas de Rua",
+    "lat": -23.5427,
+    "lng": -46.641,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5427,-46.641"
+  },
+  {
+    "nome": "Cine Bijou (Satyros)",
+    "categoria": "Cinemas de Rua",
+    "lat": -23.5484,
+    "lng": -46.6461,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5484,-46.6461"
+  },
+  {
+    "nome": "Reserva Cultural",
+    "categoria": "Cinemas de Rua",
+    "lat": -23.5656,
+    "lng": -46.6511,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5656,-46.6511"
+  },
+  {
+    "nome": "Cine Itaim Paulista",
+    "categoria": "Cinemas de Rua",
+    "lat": -23.4852,
+    "lng": -46.3801,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.4852,-46.3801"
+  },
+  {
+    "nome": "Cine Belas Artes",
+    "categoria": "Cinemas de Rua",
+    "lat": -23.5556,
+    "lng": -46.6625,
+    "link_maps": "https://www.google.com/maps/search/?api=1&query=-23.5556,-46.6625"
   }
-]   
-
+]
