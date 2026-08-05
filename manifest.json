@@ -1,0 +1,32 @@
+{
+  "name": "Cultura, Lazer & Esporte — São Paulo",
+  "short_name": "Cultura SP",
+  "description": "Mapa interativo de espaços de cultura, lazer e esporte em São Paulo — material de apoio da disciplina de Design de Produto e Serviço (1º semestre, Insper).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#1a1a1a",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
